@@ -59,6 +59,47 @@ Con los mismos costos fijos de la sección 5 (≈ $1.500.000 al mes):
 - Suscripción mensual del maestro para recibir más solicitudes.
 - Comisión pequeña si el trabajo completo también se paga por la app (opcional, con garantía como incentivo).
 
+### 0.1 Por qué la clienta vuelve: COMODIDAD (definido por Julio)
+
+**"Nosotros buscamos al gasfíter por usted."** Igual que Uber: no buscas el auto, el auto te busca a ti.
+
+**Flujo:**
+1. La señora publica en la app: "tengo una fuga en el baño" (con foto opcional).
+2. A los gasfíteres del sector les llega una notificación, como una carrera de Uber.
+3. El primero que acepta queda asignado, y a la señora le llega un aviso con su perfil, calificación y hora de llegada.
+4. La señora paga la visita en la app. La plataforma se queda con su parte (el "delta").
+5. Después de la visita, la señora lo califica.
+
+**Por qué el argumento de la comodidad es sólido:** mucha gente tiene el número de un taxista y aun así pide Uber. La comodidad de no buscar, no llamar a tres maestros y no negociar se paga. Que la señora tenga el teléfono del gasfíter no significa que lo vaya a usar: la app es más fácil.
+
+**Requisitos para el perfil del maestro:**
+- Certificado de antecedentes.
+- Cursos o títulos (y credencial SEC si trabaja con gas o electricidad).
+- Fotos de trabajos, zona de cobertura y calificaciones.
+
+### 0.2 Cómo conseguir clientas: carteles en condominios
+
+- Un cartel en cada condominio que diga: "¿Problema en la casa? Descarga la app, nosotros buscamos al maestro por ti", con un código QR.
+- Costo casi cero: solo la impresión. Hay que pedir permiso a la administración de cada condominio.
+- **Un plus:** los administradores también necesitan maestros para las áreas comunes. Si la app les sirve a ellos, el administrador se vuelve tu aliado y te deja poner el cartel.
+
+### 0.3 Lo que decide si esto funciona (sin endulzar)
+
+1. **Que alguien acepte rápido.** Es la regla número uno. Si la señora publica su pana y en 15 minutos nadie acepta, no vuelve más. Por eso, **antes de poner carteles en un sector hay que tener maestros inscritos en ese sector**: primero la oferta, después la demanda. Uber hizo lo mismo, ciudad por ciudad.
+2. **El maestro tiene incentivo para saltarse la app.** Puede decirle a la señora: "la próxima vez llámeme directo y le cobro $5.000 menos". Algunas lo harán. Otras no, por comodidad (tu argumento). Hay que medir qué porcentaje vuelve a pedir por la app.
+3. **"Cero barreras" corre para los dos lados.** Para ti es barato partir, pero también es barato copiarte. La protección es llegar primero a cada condominio y acumular calificaciones y maestros. Eso no se copia de un día para otro.
+4. **Partir chico:** un grupo de condominios en una o dos comunas, con 2 o 3 oficios, y crecer cuando el tiempo de respuesta sea bueno.
+
+### 0.4 Métricas clave de este modelo
+
+| Métrica | Meta sugerida (⚠️) |
+|---|---|
+| Tiempo hasta que un maestro acepta | < 10 minutos |
+| Solicitudes que quedan sin maestro | < 10% |
+| Clientas que piden una segunda vez por la app (en 90 días) | ≥ 30% |
+| Calificación promedio de los maestros | ≥ 4,5 / 5 |
+| Descargas por cartel o condominio | Medir con un QR distinto por condominio |
+
 ---
 
 ## 1. Veredicto directo (escrito antes de definir el modelo de la sección 0)
