@@ -9,7 +9,59 @@
 
 ---
 
-## 1. Veredicto directo
+## 0. MODELO DEFINIDO (reemplaza las secciones 4 y 5 donde no coincidan)
+
+**El negocio NO es hacer el servicio. El negocio es el MATCH**, como Uber o LinkedIn:
+
+1. El maestro arma su perfil en la app: oficio, fotos de trabajos, zona y calificación.
+2. La clienta pide un servicio. La app manda la solicitud a los maestros cercanos (como Uber) y el que acepta tiene que ir.
+3. **La clienta paga la visita (el "llamado") en la app.** Ejemplo: $15.000.
+4. La plataforma le paga al maestro su fijo (ejemplo: $10.000) y se queda con su comisión (ejemplo: $5.000).
+5. El trabajo en sí lo acuerdan la clienta y el maestro directamente. La plataforma no responde por él.
+6. Después de la visita, la clienta califica al maestro. **Las calificaciones son el producto:** con el tiempo, la gente elige maestro según la experiencia de otros usuarios.
+
+**Ventajas reales de este modelo:**
+- Cobras **antes** de que exista la fuga: la comisión va en la visita, que se paga sí o sí por la app.
+- No cargas con cotizar, supervisar ni responder por el trabajo.
+- Te diferencia de la competencia que funciona por cotización (Cronoshare y otras): **llamado inmediato con precio fijo de visita**, igual que pedir un Uber.
+
+### Números del modelo (⚠️ supuestos)
+
+| Concepto | Valor |
+|---|---|
+| Precio de la visita que paga la clienta | ⚠️ $15.000 |
+| Pago fijo al maestro | ⚠️ $10.000 |
+| Comisión de la plataforma | ⚠️ $5.000 |
+| Costo de cobro con tarjeta (~3% de $15.000) | ⚠️ −$450 |
+| **Te queda por cada visita** | **≈ $4.550** |
+
+Con los mismos costos fijos de la sección 5 (≈ $1.500.000 al mes):
+
+| Escenario | Visitas al mes | Resultado mensual (⚠️) |
+|---|---|---|
+| Inicio | 100 | −$1.045.000 |
+| **Equilibrio** | **≈ 330 (≈ 11 al día)** | **≈ $0** |
+| Bueno | 600 | +$1.230.000 |
+| Muy bueno | 1.000 | +$3.050.000 |
+
+### Lo que hay que resolver en este modelo (sin endulzar)
+
+1. **La segunda vez.** Después de la primera visita, la clienta tiene el número de ese gasfíter. La próxima vez que necesite un gasfíter, probablemente lo llamará directo. **Tú cobras por cada cliente nueva y por cada oficio nuevo que pida** (hoy gasfíter, mañana cerrajero, después pintor). Por eso conviene tener muchos oficios: cada oficio distinto es otra visita cobrada.
+   - Que la clienta tenga motivos para volver a la app: maestro disponible YA, calificaciones, pago seguro, historial.
+2. **Costo de conseguir clientas.** Si conseguir una clienta cuesta más de $4.550 en publicidad, pierdes con la primera visita. Se gana cuando esa clienta vuelve a pedir otro oficio. Por eso sirven los canales baratos: grupos de vecinos, administradores de edificios y boca a boca.
+3. **Que el maestro acepte.** El maestro deja $5.000 de su visita. Lo acepta si le llegan clientes que no tendría de otra forma. Al comienzo necesitas suficientes pedidos para que no se aburra.
+4. **Las calificaciones al inicio.** Al principio nadie tiene calificaciones, así que la app no muestra nada útil. Hay que partir con maestros verificados (carnet, antecedentes y SEC si trabajan con gas o electricidad).
+5. **Aunque no hagas el servicio, la marca es tuya.** Si un maestro que mandaste roba o hace un desastre, la clienta culpa a la app. La verificación y la opción de bloquear maestros mal calificados son obligatorias.
+6. **Ley 21.431:** este modelo (la plataforma coordina el contacto entre clienta y trabajador independiente y cobra) es justamente lo que regula esa ley. Hay que hacer un contrato con cada maestro que fije condiciones y tarifas. Revísalo con un abogado.
+
+### Ingresos extra posibles (opcionales, más adelante)
+- El maestro paga por aparecer destacado o primero en la lista.
+- Suscripción mensual del maestro para recibir más solicitudes.
+- Comisión pequeña si el trabajo completo también se paga por la app (opcional, con garantía como incentivo).
+
+---
+
+## 1. Veredicto directo (escrito antes de definir el modelo de la sección 0)
 
 1. **La idea no es nueva.** En Chile ya hay varias plataformas haciendo esto (ver sección 3). Afuera, Urban Company (India) cotiza en bolsa y Homejoy (EE.UU.) quebró. Que 10 personas digan que es buen negocio es lógico: el problema es real y todos han sufrido buscando un gasfíter. Pero eso valida el **problema**, no **tu empresa**.
 2. **El negocio puede funcionar, pero no por la idea, sino por la ejecución.** Para ganar no basta con "una app que conecte". Tienes que resolver tres cosas que matan a este modelo:
